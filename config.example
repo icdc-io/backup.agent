@@ -1,0 +1,19 @@
+# Application configuration
+BACKUP_AGENT_ID=any-uuid
+
+# oVirt Configuration
+OVIRT_ENDPOINT=https://ovirt.example.com/ovirt-engine/api
+OVIRT_USERNAME=admin@internal
+OVIRT_PASSWORD=admin_password
+OVIRT_TIMEOUT=3m
+
+# RabbitMQ Configuration
+RABBITMQ_HOST=localhost
+RABBITMQ_PORT=5672
+RABBITMQ_USERNAME=guest
+RABBITMQ_PASSWORD=guest
+
+# Queue Configuration
+AMQP_PROVIDER_QUEUE=provider
+AMQP_JOBS_QUEUE=jobs
+
